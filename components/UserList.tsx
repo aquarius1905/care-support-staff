@@ -1,5 +1,6 @@
-import { ActivityIndicator, Alert, FlatList, SafeAreaView, Text, View } from 'react-native';
+import { ActivityIndicator, Alert, FlatList, Text, View } from 'react-native';
 import React, { useState } from 'react';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 import Header from '@/components/Header';
 import TimePickerModal from '@/components/TimePickerModal';
