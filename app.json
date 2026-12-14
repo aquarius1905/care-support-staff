@@ -7,16 +7,16 @@
     "icon": "./assets/images/icon.png",
     "scheme": "caresuportstaff",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aquarius1905.caresupportstaff"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.aquarius1905.caresupportstaff"
     },
     "web": {
       "bundler": "metro",
